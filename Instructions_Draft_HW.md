@@ -1,6 +1,6 @@
 # Homework: Loops
 
-# Learning Objectives
+# Learning Outcomes
 You will complete two loops, one in each function, to create a functional looping set of three-round rock, paper, scissors games.
 
 For this homework, you need to complete three tasks:
