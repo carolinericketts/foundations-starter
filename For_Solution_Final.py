@@ -22,12 +22,14 @@ If user and comp points are equal after the third round, prints "Draw!" and exit
     PARAMS:
         - user: string"""
     
+    # defining variables
     user_score = 0
     comp_score = 0
     round = 0
     for round in range(3):
         user = input("Rock, Paper, or Scissors?: ")
         comp = random.choice(options)
+        # generating computer responses per round
         if user == comp:
             print(f"I chose {comp}. Draw!")
         elif (user == "Rock" and comp == "Scissors") or (user == "Paper" and comp == "Rock") or (user == "Scissors" and comp == "Paper"):
@@ -38,6 +40,7 @@ If user and comp points are equal after the third round, prints "Draw!" and exit
             comp_score += 1
         print(f"Your score: {user_score}; My score: {comp_score}")
         round += 1
+        # updating round
         if (user_score >= 2 and comp_score != 2) or (user_score > comp_score and round == 3):
             print("You won the game!")
             break
@@ -63,8 +66,10 @@ If user enters N, exits loop.
     
     while True:
         user_input = input("Wanna play best of three Rock, Paper, Scissors? Y/N: ")
+        # directing user to game
         if user_input == "Y":
             game()
+        # exiting loop
         elif user_input == "N":
             break
 
