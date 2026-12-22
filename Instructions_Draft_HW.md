@@ -7,7 +7,7 @@ For this homework, you need to complete three tasks:
 
   1. Within `game()`, create a loop utilizing the `random()` function to create a three-round rock, paper, scissors game.
   2. Modify your code in `game()` to track each player's score, and to stop the game at three rounds OR when one player has reached two points.
-  3. Code a loop within the main function to ask if the player wants to play.
+  3. Code a loop within the main function to ask if the player wants to play, which continues until the player answers no.
 
 So you understand what we are shooting for, an example run looks like this:
 ```
@@ -54,11 +54,10 @@ The objective of this task is to create a three-round rock, paper, scissors game
   * If the user inputs a response that is the same as the computer (ex. "Scissors"), then the function should print out the following message:
     `I chose Scissors. Draw!`
 
-
-
 ### Tip:
 
 The global variable `options` will be useful in the `random()` function!
+
 
 ## Task 2: Track points
 
@@ -80,10 +79,11 @@ The objective of this task is to modify your code in `game()` to track each play
 
 ### Within `main()` function
 
-The objective of this task is to code a loop within the main function to continuously ask if the player wants to play.
+The objective of this task is to code a loop within the main function to continuously ask if the player wants to play, which continues until the player answers no.
 
   * If the user wants to play, direct them to the game function.
   * If the user does not want to play, exit the loop.
+
 
 # Output Examples
 
